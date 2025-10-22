@@ -1,6 +1,7 @@
 /build
 /target
 .vscode
+
 .idea
 .DS_Store
 libsciter-gtk.so
